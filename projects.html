@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Ethan Chuang</title>
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=satoshi@400,500,700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">EC</a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="experience.html">Experience</a>
+        <a class="nav-link active" href="projects.html">Projects</a>
+        <a class="nav-link" href="publications.html">Publications</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle">Menu</button>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">Selected Work</h1>
+        <p class="reveal" style="transition-delay: 120ms; max-width: 640px;">
+          A focused set of projects across NLP, multimodal systems, and applied ML.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="projects-controls">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="nlp">NLP</button>
+          <button class="filter-btn" data-filter="multimodal">Multimodal</button>
+          <button class="filter-btn" data-filter="ml">ML</button>
+          <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+        </div>
+
+        <div class="projects-grid">
+          <a class="project-card reveal" data-category="nlp healthcare" href="projects/chinese-medical-qa.html">
+            <div class="project-thumb">
+              <img src="assets/project-placeholder.svg" alt="Chinese Medical QA System" />
+              <div class="project-overlay">View Project →</div>
+            </div>
+            <div class="project-body">
+              <h3>Chinese Medical QA System</h3>
+              <p>Fine-tuned Breeze 7B for Traditional Chinese clinical QA with a modular RAG pipeline.</p>
+              <div class="project-tags">
+                <span>RAG</span><span>Fine-tuning</span><span>Healthcare</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" style="transition-delay: 120ms;" data-category="nlp healthcare" href="projects/dental-simulation-qa.html">
+            <div class="project-thumb">
+              <img src="assets/project-placeholder.svg" alt="Dental Simulation Exam QA" />
+              <div class="project-overlay">View Project →</div>
+            </div>
+            <div class="project-body">
+              <h3>Dental Simulation Exam QA</h3>
+              <p>Internal evaluation tool using synthetic QA and retrieval-augmented scoring.</p>
+              <div class="project-tags">
+                <span>RAG</span><span>Evaluation</span><span>Synthetic Data</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" style="transition-delay: 240ms;" data-category="multimodal healthcare" href="projects/elderly-care-companion.html">
+            <div class="project-thumb">
+              <img src="assets/project-placeholder.svg" alt="Elderly Care Companion" />
+              <div class="project-overlay">View Project →</div>
+            </div>
+            <div class="project-body">
+              <h3>Elderly Care Companion</h3>
+              <p>Multimodal chatbot deployed at Kaohsiung Veterans Hospital using Gemini Vision + Whisper.</p>
+              <div class="project-tags">
+                <span>Multimodal</span><span>Deployment</span><span>Healthcare</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" data-category="multimodal" href="projects/nutrline.html">
+            <div class="project-thumb">
+              <img src="assets/project-placeholder.svg" alt="nutriLINE" />
+              <div class="project-overlay">View Project →</div>
+            </div>
+            <div class="project-body">
+              <h3>nutriLINE</h3>
+              <p>LINE chatbot that analyzes food photos and returns nutrition estimates via Gemini Vision.</p>
+              <div class="project-tags">
+                <span>Chatbot</span><span>Vision API</span><span>Prototyping</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" style="transition-delay: 120ms;" data-category="ml" href="projects/supervised-learning-benchmark.html">
+            <div class="project-thumb">
+              <img src="assets/project-placeholder.svg" alt="Supervised Learning Benchmark" />
+              <div class="project-overlay">View Project →</div>
+            </div>
+            <div class="project-body">
+              <h3>Supervised Learning Benchmark</h3>
+              <p>Replicated Caruana & Niculescu-Mizil (2006) across 4 datasets with scaling experiments.</p>
+              <div class="project-tags">
+                <span>ML</span><span>Classification</span><span>Benchmarking</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" style="transition-delay: 240ms;" data-category="ml" href="projects/lstm-etf-forecaster.html">
+            <div class="project-thumb">
+              <img src="assets/project-placeholder.svg" alt="LSTM ETF Forecaster" />
+              <div class="project-overlay">View Project →</div>
+            </div>
+            <div class="project-body">
+              <h3>LSTM ETF Forecaster</h3>
+              <p>PyTorch LSTM network for S&amp;P 500 ETF price prediction with feature engineering.</p>
+              <div class="project-tags">
+                <span>Deep Learning</span><span>Time Series</span><span>Finance</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2025 Ethan Chuang · Built with curiosity</div>
+      <div>
+        <a href="https://github.com/e40125" target="_blank" rel="noreferrer">GitHub</a> ·
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
